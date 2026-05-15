@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\goran\\source\\repos\\FINKI_Bets\\FinkiBetsAdmin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88B8B431-10D5-4302-992B-23A0BD3F6230}|FinkiBetsAdmin\\FinkiBetsAdmin.csproj|c:\\users\\goran\\source\\repos\\finki_bets\\finkibetsadmin\\finkibetsadmin\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B8B431-10D5-4302-992B-23A0BD3F6230}|FinkiBetsAdmin\\FinkiBetsAdmin.csproj|solutionrelative:finkibetsadmin\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 103,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\goran\\source\\repos\\FINKI_Bets\\FinkiBetsAdmin\\FinkiBetsAdmin\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "FinkiBetsAdmin\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\goran\\source\\repos\\FINKI_Bets\\FinkiBetsAdmin\\FinkiBetsAdmin\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "FinkiBetsAdmin\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAuwCYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T02:44:22.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

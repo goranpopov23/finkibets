@@ -1,0 +1,39 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model List<FinkiBetsAdmin.Models.Ticket>
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Ticket ID</th>
+            <th scope="col">User ID</th>
+            <th scope="col">In Play</th>
+            <th scope="col">Total Odds</th>
+            <th scope="col">Stake</th>
+            <th scope="col">Potential Payout</th>
+            <th scope="col">Invoice</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var item in Model)
+        {
+            var payout = item.stake * item.totalOdds;
+            var inPlay = @item.isClosed ? "In Play" : "Not In Play";
+            var totalOdds = item.totalOdds.ToString("N2");
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.UserId</td>
+                <td>@inPlay</td>
+                <td>@totalOdds</td>
+                <td>@item.stake</td>
+                <td>@payout.ToString("N2")</td>
+                <td>
+                    <a class="btn btn-secondary" asp-action="CreateInvoice" asp-route-id="@item.Id">Create Invoice</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
